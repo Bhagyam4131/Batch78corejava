@@ -1,12 +1,11 @@
-package com.Arrays;
+package Sortings;
 
 import java.util.Arrays;
 
-public class Selectionsort {
+public class SelectionSort {
 
-    public static void main(String[] args) {
-
-        int arr[] = {9, 4, 2, 7, 1, 3, 8, 6};//{1,2,3,4,6,7,8,9}
+	public static void main(String[] args) {
+		int arr[] = {9, 4, 2, 7, 1, 3, 8, 6};//{1,2,3,4,6,7,8,9}
 
         System.out.println("Before sort : " + Arrays.toString(arr));
 
@@ -28,5 +27,7 @@ public class Selectionsort {
 
             System.out.println("After sort : " + Arrays.toString(arr));
         }
-    }
+
+	}
+
 }
